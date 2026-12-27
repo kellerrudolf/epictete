@@ -19,7 +19,7 @@ Un extrait de la réponse, copié tel quel :
 Il faut Claude Code et Git. Dans un terminal :
 
 ```
-git clone https://github.com/rudolfkeller81-cloud/epictete "$HOME/.claude/skills/epictete"
+git clone https://github.com/kellerrudolf/epictete "$HOME/.claude/skills/epictete"
 ```
 
 Le *Manuel* est téléchargé en même temps : rien d'autre à récupérer.
